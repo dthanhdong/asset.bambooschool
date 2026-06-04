@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root.light {
+  /* High contrast Slate overrides for school environments */
+  --color-slate-950: #ffffff !important;      /* Base workstation viewport bg -> Pure White */
+  --color-slate-900: #f8fafc !important;      /* Dynamic containers, modal popups, cards -> Soft Off-White */
+  --color-slate-850: #f1f5f9 !important;      /* Hover backdrops, subtle list rows -> Soft Slate */
+  --color-slate-800: #e2e8f0 !important;      /* Main structural dividers, border accents -> Definite crisp borders (high contrast) */
+  --color-slate-700: #cbd5e1 !important;      /* Focus/Hover border outlines */
+  --color-slate-600: #94a3b8 !important;      /* Secondary borders, placeholders */
+  --color-slate-500: #64748b !important;      /* Inactive icons, subtle headers */
+  --color-slate-400: #475569 !important;      /* Non-essential helper captions, muted summary fields */
+  --color-slate-300: #334155 !important;      /* Regular table text, field values */
+  --color-slate-200: #1e293b !important;      /* Primary information text, normal headings */
+  --color-slate-100: #0f172a !important;      /* Highest emphasis text, titles, brand names */
+  --color-slate-50: #020617 !important;       /* Bold black contrast indicators */
+
+  /* Emerald brand colors - adapted for excellent light-background contrast */
+  --color-emerald-400: #047857 !important;    /* Emerald-700 (Very rich and legible) */
+  --color-emerald-500: #059669 !important;    /* Emerald-600 */
+  --color-emerald-600: #047857 !important;    /* Emerald-700 */
+  --color-emerald-700: #065f46 !important;    /* Emerald-800 */
+  --color-emerald-950: #f0fdf4 !important;    /* Light pasture green background instead of deep dark-green */
+
+  /* Blue labels and secondary links - boosted contrast */
+  --color-blue-400: #1d4ed8 !important;       /* Blue-700 */
+  --color-blue-500: #2563eb !important;       /* Blue-600 */
+  --color-blue-600: #1d4ed8 !important;       /* Blue-700 */
+  --color-blue-950: #eff6ff !important;       /* Soft sky blue background tag background */
+
+  /* Amber warnings and status indicators - optimized */
+  --color-amber-400: #b45309 !important;      /* Amber-700 */
+  --color-amber-500: #d97706 !important;      /* Amber-600 */
+  --color-amber-950: #fffbeb !important;      /* Soft parchment yellow tag background */
+
+  /* Red danger or thu hồi actions - safety boost */
+  --color-red-400: #b91c1c !important;        /* Red-700 */
+  --color-red-500: #dc2626 !important;        /* Red-600 */
+  --color-red-950: #fef2f2 !important;        /* Soft safety red background */
+}
+
+/* Light mode specific element adjustments */
+:root.light .backdrop-blur-xl {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  backdrop-filter: blur(20px) !important;
+}
+
+:root.light .shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.08) !important;
+}
+
+:root.light .shadow-xl {
+  box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.05) !important;
+}
+
+:root.light select option {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
+}
+
+:root.light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+:root.light ::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 6px;
+}
+
+:root.light ::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom interactive slow spin animation for Sun icon */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 15s linear infinite;
+}

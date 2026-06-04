@@ -1,0 +1,6 @@
+{
+  "name": "Bamboo School Asset Management",
+  "description": "Hệ thống quản lý tài sản, điều chuyển thiết bị và xuất biên bản bàn giao bàn giao cho các cơ sở của Trường học Tre (Bamboo School).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
